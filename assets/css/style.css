@@ -238,7 +238,7 @@ header nav .nav_logo{
 .About_section .img_column{
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
 }
 .About_section .img_column .about_img{
     width: 350px;
