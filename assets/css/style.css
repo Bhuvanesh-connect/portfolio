@@ -412,9 +412,9 @@ header nav .nav_logo{
 .Skill_section .content_row > div:nth-child(8) .card img{
     filter: invert(47%) sepia(61%) saturate(349%) hue-rotate(94deg);
 }
-.Skill_section .content_row > div:nth-child(9) .card img{
+/* .Skill_section .content_row > div:nth-child(9) .card img{
     filter: invert(43%) sepia(79%) saturate(618%) hue-rotate(189deg) brightness(93%) contrast(94%);
-}
+} */
 .Skill_section .content_row > div:nth-child(10) .card img{
     filter: invert(64%) sepia(73%) saturate(5083%) hue-rotate(174deg) brightness(100%) contrast(101%);
 }
